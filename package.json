@@ -84,7 +84,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@rhapsodic/eslint-config": "^7.0.0",
-    "@rhapsodic/stylelint-config": "^2.0.0",
+    "@rhapsodic/stylelint-config": "^3.0.0",
     "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.1.1",
     "bumpp": "^12.3.0",
