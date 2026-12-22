@@ -83,7 +83,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@rhapsodic/eslint-config": "^7.0.0",
+    "@rhapsodic/eslint-config": "^8.0.0",
     "@rhapsodic/stylelint-config": "^3.0.0",
     "@types/node": "^26.6.11",
     "@vitejs/plugin-vue": "^6.1.1",
